@@ -25,7 +25,6 @@ The main objective is to help customers understand product strengths and weaknes
 - SpaCy
 - Hugging Face RoBERTa
 - LangChain
-- DistilBART
 - PostgreSQL
 - Streamlit
 - Scikit-learn
